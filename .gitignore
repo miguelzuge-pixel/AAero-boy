@@ -1,0 +1,5 @@
+# pastas e arquivos que não precisam ir para o GitHub
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
